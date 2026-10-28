@@ -66,3 +66,6 @@ Tekort -------x--------------------- Teveel
 
 Tekort x---------------------------- Teveel
 
+
+feedback: ik heb goede structuur aan het begin van de les maar aan het einde als ik alles heb gedaan val ik een beetje weg.
+
