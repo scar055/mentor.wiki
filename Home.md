@@ -70,7 +70,7 @@ Tekort x---------------------------- Teveel
 feedback: ik heb goede structuur aan het begin van de les maar aan het einde als ik alles heb gedaan val ik een beetje weg.
 
 
-mentoren dag 4 sprint 4
+# mentoren dag 4 sprint 4
 
 we moeten kijken van welke groep hoe ver ze zijn met de style guide het groepje dat het meest achteloopt helpen we dan eerst.
 van de eerste jaars hebben ze een beetje allemaal het af/ bij de les behalve een groep die had 1 vraag en toen waren we klaar.
