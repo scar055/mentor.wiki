@@ -76,3 +76,6 @@ we moeten kijken van welke groep hoe ver ze zijn met de style guide het groepje 
 van de eerste jaars hebben ze een beetje allemaal het af/ bij de les behalve een groep die had 1 vraag en toen waren we klaar.
 
 
+# mentoren dag 5 sprint 5
+vandaag heb ik alleen lopen mentoren. door de klas heen gelopen en bij tafels lopen kijken of ze hulp nodig hebben. ik heb wat mensen geholpen op hun javascript 3 stappen plan en het bedenken van hun interactie die ze  ontwerpen.
+
