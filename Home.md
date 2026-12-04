@@ -79,3 +79,45 @@ van de eerste jaars hebben ze een beetje allemaal het af/ bij de les behalve een
 # mentoren dag 5 sprint 5
 vandaag heb ik alleen lopen mentoren. door de klas heen gelopen en bij tafels lopen kijken of ze hulp nodig hebben. ik heb wat mensen geholpen op hun javascript 3 stappen plan en het bedenken van hun interactie die ze  ontwerpen.
 
+# mentor review v2
+
+- Je bent een keer per twee weken aanwezig op het afgesproken moment
+
+Tekort ------------------x---------- Teveel
+
+
+- Je stapt actief op eerstejaars studenten af om ze te helpen
+
+Tekort -------------x--------------- Teveel
+
+
+- Je luistert, vat samen en vraagt door bij het helpen van studenten
+
+Tekort -----------------x----------- Teveel
+
+
+- Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+
+Tekort ----------------------x------ Teveel
+
+
+- Je beantwoordt vragen over HTML, CSS en JS
+
+Tekort ------------------x---------- Teveel
+
+
+- Je doet code & design reviews op leertaken en geeft feedback in issues van eerstejaars
+
+Tekort -----------------x----------- Teveel
+
+
+- Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt
+
+Tekort ----------x------------------ Teveel
+
+
+- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+
+Tekort x---------------------------- Teveel
+
+verbeteringen voor mentoren: aan het einde van de les als we de klas helpen aan de docent meegeven wie er nog achterloopt. en feedback geven ik ben nu voornamelijk aan het helpen met opdrachten die ze niet helemaal begrijpen.
